@@ -35,6 +35,9 @@ sudo apt install qemu-system-x86 ovmf
 sudo apt install gcc busybox-static
 ```
 
+[docs/DEVELOPMENT-SETUP.md](docs/DEVELOPMENT-SETUP.md) lists every tool the
+build and tests use (with versions known to work) and how to work on a Mac.
+
 Then, from this directory:
 
 ```sh
